@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+input_pdfs/
+output/
+*.zip
+*.zip
